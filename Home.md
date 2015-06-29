@@ -1,6 +1,6 @@
 # Building Apps for more than one platform with no additional effort!
 
-MVVM_basics_ is a .NET library that provides App developers with a framework to develop Apps for multiple target platforms without writing redundant code. If you've got a great idea for implementing a Windows 8 App - why not publish the same App also for Windows Phone, or as a small Desktop Tool to be used on conventional personal computers? With MVVMbasics you don't even need to write additional code besides creating the basic user interface for the additional target platforms. In addition, even if you don't want to release Apps for all the platforms right now, you can still add additional target platforms later on without the need of converting the whole codebase to different APIs.
+MVVMbasics is a .NET library that provides App developers with a framework to develop Apps for multiple target platforms without writing redundant code. If you've got a great idea for implementing a Windows 8 App - why not publish the same App also for Windows Phone, or as a small Desktop Tool to be used on conventional personal computers? With MVVMbasics you don't even need to write additional code besides creating the basic user interface for the additional target platforms. In addition, even if you don't want to release Apps for all the platforms right now, you can still add additional target platforms later on without the need of converting the whole codebase to different APIs.
 
 The MVVMbasics framework builds upon the well-known MVVM design pattern and the .NET Portable Class Library technology, however it standardizes the differences in implementations for the Windows Desktop (WPF), Windows 8 Store Apps, and Windows Phone platforms, allowing to write code that seamlessly interacts with all those platforms.
 
@@ -38,12 +38,12 @@ However, MVVMbasics is an interesting option even for single-platform projects, 
 ## Resources
 For detailed information about the usage of the MVVMbasics framework, visit the product pages at **[http://mvvmbasics.mobilemotion.eu](http://mvvmbasics.mobilemotion.eu)**:
 
-### [→ Version History](http://www.mobilemotion.eu/?page_id=1142&amp;lang=en)
+**[→ Version History](http://www.mobilemotion.eu/?page_id=1142&amp;lang=en)**
 
-### [→ Documentation & Tutorials](http://www.mobilemotion.eu/?page_id=739&amp;lang=en)
+**[→ Documentation & Tutorials](http://www.mobilemotion.eu/?page_id=739&amp;lang=en)**
 
-### [→ Project Templates](http://www.mobilemotion.eu/?page_id=747&amp;lang=en)
+**[→ Project Templates](http://www.mobilemotion.eu/?page_id=747&amp;lang=en)**
 
-### [→ Class Reference](http://mvvmbasics.mobilemotion.eu/reference/)
+**[→ Class Reference](http://mvvmbasics.mobilemotion.eu/reference/)**
 
-### [→ Download](http://www.mobilemotion.eu/?page_id=751&amp;lang=en)
+**[→ Download](http://www.mobilemotion.eu/?page_id=751&amp;lang=en)**
